@@ -1,5 +1,3 @@
-# Barkly Infrastructure
-
 Barkly uses Docker, Kubernetes and Helm as separate infrastructure
 layers. This page is a high-level architectural overview; implementation
 details and commands remain close to the code in the repository.
